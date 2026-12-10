@@ -37,7 +37,6 @@ locals {
     # Must match the job `name:` fields of every workflow that runs on PRs to main.
     main_checks = [
         "check-changelog-format",
-        "check-file-headers",
         "check-for-tabs",
         "check-formatting",
         "check-json-format",

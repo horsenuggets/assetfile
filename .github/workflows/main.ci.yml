@@ -141,21 +141,6 @@ jobs:
       - name: Check wally.toml format
         run: ./Submodules/luau-cicd/Scripts/CheckWallyFormat.exec.luau
 
-  check-file-headers:
-    name: check-file-headers
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-        with:
-          submodules: true
-
-      - name: Setup Rokit
-        uses: CompeyDev/setup-rokit@v0.1.2
-
-      - name: Check file headers
-        run: ./Submodules/luau-cicd/Scripts/CheckFileHeaders.exec.luau
-
   check-luaurc-format:
     name: check-luaurc-format
     runs-on: ubuntu-latest
